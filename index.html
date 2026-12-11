@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Indrajeet Mali — Junior QA / Software Tester portfolio. Manual testing, Selenium, Java, SQL and API testing.">
+<title>Indrajeet Mali | QA Engineer Portfolio</title>
+<style>
+:root{--bg:#080d1b;--panel:#111a31;--panel2:#192541;--text:#f3f6ff;--muted:#aab7d1;--line:rgba(166,190,255,.16);--accent:#63e6d1;--accent2:#9b8cff;--max:1120px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 82% 3%,rgba(104,92,220,.28) 0,transparent 34%),radial-gradient(ellipse at 8% 32%,rgba(43,197,190,.12) 0,transparent 30%),var(--bg);color:var(--text);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 40px));margin:auto}
+nav{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+.brand{font-weight:800;letter-spacing:.4px}.brand span{color:var(--accent)}.navlinks{display:flex;gap:26px;color:var(--muted);font-size:14px}.navlinks a:hover{color:var(--accent)}
+.hero{padding:94px 0 78px;display:grid;grid-template-columns:1.3fr .7fr;gap:55px;align-items:center}
+.eyebrow{color:var(--accent);font-size:13px;font-weight:700;letter-spacing:2px;text-transform:uppercase}
+h1{font-size:clamp(42px,6vw,70px);line-height:1.06;letter-spacing:-2.5px;margin:17px 0 20px}
+h1 em{font-style:normal;color:var(--accent)}.lead{font-size:18px;color:var(--muted);max-width:650px}
+.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:9px;font-weight:700;font-size:14px;border:1px solid var(--line);transition:.2s}
+.btn.primary{background:linear-gradient(110deg,var(--accent),#9af0d8);color:#07131a;border-color:transparent;box-shadow:0 8px 24px rgba(99,230,209,.18)}.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}
+.hero-card{background:linear-gradient(145deg,rgba(99,230,209,.17),rgba(155,140,255,.15) 58%,rgba(17,26,49,.9));border:1px solid var(--line);border-radius:22px;padding:27px;box-shadow:0 22px 70px rgba(0,0,0,.22)}
+.avatar{height:76px;width:76px;border-radius:20px;background:linear-gradient(135deg,var(--accent),var(--accent2));box-shadow:0 12px 34px rgba(99,230,209,.22);display:grid;place-items:center;color:#07131a;font-size:28px;font-weight:900;margin-bottom:22px}
+.hero-card h3{margin:0 0 4px;font-size:21px}.sub{color:var(--muted);font-size:14px}
+.quick{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:23px}
+.quick div{background:rgba(5,10,22,.28);padding:13px;border-radius:10px;border:1px solid var(--line)}
+.quick strong{display:block;color:var(--accent);font-size:18px}.quick small{color:var(--muted)}
+section{padding:70px 0;border-top:1px solid var(--line)}.section-head{max-width:650px;margin-bottom:30px}
+.kicker{color:var(--accent);font-size:12px;letter-spacing:1.8px;text-transform:uppercase;font-weight:800}
+h2{font-size:clamp(29px,4vw,40px);line-height:1.2;margin:8px 0 12px;letter-spacing:-1px}
+.section-head p,.muted{color:var(--muted)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.card{background:linear-gradient(145deg,rgba(20,31,57,.98),rgba(14,22,41,.98));border:1px solid var(--line);border-radius:16px;padding:24px}
+.card h3{margin:0 0 10px;font-size:19px}.card p{color:var(--muted);margin:0}
+.tags{display:flex;flex-wrap:wrap;gap:9px;margin-top:17px}.tag{font-size:13px;padding:7px 11px;border-radius:7px;background:var(--panel2);border:1px solid var(--line);color:#dce6fa}
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.skill{background:linear-gradient(145deg,#141f39,#10182c);border:1px solid var(--line);border-radius:14px;padding:21px}.skill .num{color:var(--accent);font-size:12px;font-weight:800;letter-spacing:1px}.skill h3{margin:7px 0}.skill p{color:var(--muted);font-size:14px;margin:0}
+.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.project{background:linear-gradient(145deg,#172442 0%,#111a31 58%,#101729 100%);border:1px solid var(--line);border-radius:16px;padding:25px;display:flex;flex-direction:column;min-height:265px}
+.project-top{display:flex;justify-content:space-between;align-items:center;gap:12px}.project-type{font-size:11px;color:var(--accent);letter-spacing:1.2px;font-weight:800;text-transform:uppercase}
+.project h3{font-size:22px;margin:14px 0 8px}.project:hover,.skill:hover,.card:hover{border-color:rgba(99,230,209,.38);transform:translateY(-3px);transition:transform .22s ease,border-color .22s ease}.project p{color:var(--muted);margin:0 0 18px}.project .tags{margin-top:auto}
+.timeline{border-left:1px solid rgba(119,224,192,.45);padding-left:25px;margin-left:8px}.timeline-item{position:relative;padding:0 0 27px}.timeline-item:before{content:"";position:absolute;left:-31px;top:8px;width:11px;height:11px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 5px rgba(119,224,192,.12)}
+.timeline-item h3{margin:0}.timeline-item p{color:var(--muted);margin:5px 0 0}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:25px;align-items:start}.contact-list{display:grid;gap:12px}.contact-row{padding:15px 17px;background:var(--panel);border:1px solid var(--line);border-radius:10px}.contact-row span{display:block;color:var(--muted);font-size:12px}.contact-row strong{font-size:15px}
+footer{padding:28px 0;color:var(--muted);font-size:13px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.note{font-size:12px;color:#8290aa;margin-top:14px}
+@media(max-width:800px){.hero{grid-template-columns:1fr;padding:65px 0}.hero-card{max-width:480px}.skills{grid-template-columns:1fr 1fr}.navlinks{gap:13px;font-size:12px}.about-grid,.contact{grid-template-columns:1fr}}
+@media(max-width:560px){.wrap{width:min(100% - 28px,var(--max))}nav{height:auto;padding:18px 0;align-items:flex-start;gap:15px;flex-direction:column}.navlinks{flex-wrap:wrap}.hero{padding:52px 0}.skills,.projects{grid-template-columns:1fr}section{padding:53px 0}h1{letter-spacing:-1.7px}}
+</style>
+</head>
+<body>
+<header class="wrap">
+<nav>
+  <a class="brand" href="#home">INDRAJEET<span>.</span></a>
+  <div class="navlinks">
+    <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#learning">Journey</a><a href="#contact">Contact</a>
+  </div>
+</nav>
+</header>
+<main>
+<div class="wrap">
+<section class="hero" id="home" style="border:0">
+  <div>
+    <div class="eyebrow">Junior QA / Software Tester · Pune, India</div>
+    <h1>Finding the details<br>that make software <em>better.</em></h1>
+    <p class="lead">Hi, I’m Indrajeet Mali. I’m a BCA graduate building my career in software testing. I enjoy exploring applications, thinking through real user scenarios, and reporting issues clearly so teams can deliver reliable software.</p>
+    <div class="actions">
+      <a class="btn primary" href="#projects">Explore my work ↗</a>
+      <a class="btn" href="#contact">Get in touch</a>
+    </div>
+  </div>
+  <aside class="hero-card">
+    <div class="avatar">IM</div>
+    <h3>Indrajeet Mali</h3>
+    <div class="sub">Entry-level QA professional</div>
+    <div class="quick">
+      <div><strong>Manual</strong><small>Testing</small></div>
+      <div><strong>Java</strong><small>Automation foundation</small></div>
+      <div><strong>SQL</strong><small>Database checks</small></div>
+      <div><strong>API</strong><small>Postman basics</small></div>
+    </div>
+    <p class="note">Open to entry-level QA / Software Tester opportunities.</p>
+  </aside>
+</section>
+
+<section id="about">
+  <div class="section-head"><div class="kicker">A little about me</div><h2>Curious by nature. Careful by practice.</h2><p>I approach testing from a user’s point of view: understand what should happen, try different paths, notice what feels wrong, and document what I find.</p></div>
+  <div class="about-grid">
+    <div class="card"><h3>My approach</h3><p>I focus on clear test scenarios, meaningful test cases, positive and negative testing, and straightforward bug reports. I’m comfortable learning new tools and improving through hands-on practice.</p></div>
+    <div class="card"><h3>Education & training</h3><p><strong>Bachelor of Computer Applications (BCA)</strong><br>Shivaji University · 2023–2026<br><br><strong>Software Testing Training</strong><br>Fortune Cloud Technologies, Pune<br>Manual testing and automation fundamentals.</p></div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="section-head"><div class="kicker">What I work with</div><h2>Skills & tools</h2><p>A practical foundation across manual testing, automation basics, databases, and API testing.</p></div>
+  <div class="skills">
+    <div class="skill"><div class="num">01 / TESTING</div><h3>Manual Testing</h3><p>SDLC, STLC, test scenarios, test cases, defect life cycle, regression, retesting, exploratory testing and RTM.</p></div>
+    <div class="skill"><div class="num">02 / AUTOMATION</div><h3>Java & Selenium</h3><p>Core Java fundamentals, Selenium WebDriver, locators, XPath, waits and TestNG fundamentals.</p></div>
+    <div class="skill"><div class="num">03 / DATABASE</div><h3>SQL</h3><p>SELECT queries, filtering, sorting, joins, grouping and basic data validation.</p></div>
+    <div class="skill"><div class="num">04 / API</div><h3>API Testing</h3><p>Postman basics, HTTP methods, status codes, request payloads and response validation.</p></div>
+    <div class="skill"><div class="num">05 / TOOLS</div><h3>QA Tools</h3><p>Jira fundamentals, Eclipse IDE, Git and GitHub basics, Chrome Developer Tools.</p></div>
+    <div class="skill"><div class="num">06 / WEB</div><h3>Web Fundamentals</h3><p>HTML, CSS and JavaScript fundamentals; inspecting web elements and browser behaviour.</p></div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="section-head"><div class="kicker">Selected practice work</div><h2>Projects & testing practice</h2><p>Hands-on practice projects where I applied test design, validation, and defect-focused thinking.</p></div>
+  <div class="projects">
+    <article class="project">
+      <div class="project-top"><span class="project-type">Manual testing</span><span class="sub">01</span></div>
+      <h3>Inflow Inventory Application</h3>
+      <p>Practised testing the Sales Order module, including editable item fields, dropdown behaviour, the Add New flow, and remarks-field validation. Focused on input validation and expected field behaviour.</p>
+      <div class="tags"><span class="tag">Test scenarios</span><span class="tag">Positive / Negative</span><span class="tag">Validation</span></div>
+    </article>
+    <article class="project">
+      <div class="project-top"><span class="project-type">Web application testing</span><span class="sub">02</span></div>
+      <h3>SauceDemo – E-commerce flow</h3>
+      <p>Practised end-to-end scenarios around login, product listing, sorting, cart operations, and checkout. Considered valid and invalid inputs and checked whether the application responded as expected.</p>
+      <div class="tags"><span class="tag">Functional testing</span><span class="tag">Test cases</span><span class="tag">UI checks</span></div>
+    </article>
+    <article class="project">
+      <div class="project-top"><span class="project-type">API testing practice</span><span class="sub">03</span></div>
+      <h3>REST API Practice with Postman</h3>
+      <p>Worked with sample REST endpoints to understand GET and POST requests, request bodies, response data, and HTTP status-code validation.</p>
+      <div class="tags"><span class="tag">Postman</span><span class="tag">JSON</span><span class="tag">HTTP</span></div>
+    </article>
+    <article class="project">
+      <div class="project-top"><span class="project-type">Database practice</span><span class="sub">04</span></div>
+      <h3>SQL Query Practice</h3>
+      <p>Practised retrieving and validating data using filters, sorting, aggregate functions, joins, and queries for identifying duplicate records.</p>
+      <div class="tags"><span class="tag">SQL</span><span class="tag">Joins</span><span class="tag">Data validation</span></div>
+    </article>
+  </div>
+  <p class="note">These are learning and practice projects, not commercial client engagements.</p>
+</section>
+
+<section id="learning">
+  <div class="section-head"><div class="kicker">My journey</div><h2>Learning, practising, improving.</h2></div>
+  <div class="timeline">
+    <div class="timeline-item"><h3>BCA · 2023–2026</h3><p>Built a foundation in computer applications and programming concepts.</p></div>
+    <div class="timeline-item"><h3>Software Testing Training · Pune</h3><p>Completed training covering manual testing concepts and automation fundamentals.</p></div>
+    <div class="timeline-item"><h3>Current focus</h3><p>Strengthening practical QA skills, Java + Selenium automation, SQL, API testing, and interview readiness.</p></div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="contact">
+    <div><div class="kicker">Let's connect</div><h2>Have a QA opportunity?</h2><p class="muted">I’m interested in entry-level Software Tester / QA opportunities where I can contribute, learn from an experienced team, and grow as a tester.</p></div>
+    <div class="contact-list">
+      <a class="contact-row" href="mailto:indrajitmali19@gmail.com"><span>Email</span><strong>indrajitmali19@gmail.com</strong></a>
+      <a class="contact-row" href="https://www.linkedin.com/in/indrajeet-mali-7123a8415/" target="_blank" rel="noopener"><span>LinkedIn</span><strong>linkedin.com/in/indrajeet-mali-7123a8415</strong></a>
+      <a class="contact-row" href="https://github.com/indrajitmali19-1111" target="_blank" rel="noopener"><span>GitHub</span><strong>github.com/indrajitmali19-1111</strong></a>
+      <div class="contact-row"><span>Location</span><strong>Pune, Maharashtra, India</strong></div>
+    </div>
+  </div>
+  
+</section>
+</div>
+</main>
+<footer class="wrap"><span>© 2026 Indrajeet Mali</span><span>Built with care · QA / Software Testing</span></footer>
+</body>
+</html>
